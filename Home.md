@@ -1,1 +1,1 @@
-Welcome to the MP_KYJC wiki!
+# Welcome to the MP_KYJC wiki!
