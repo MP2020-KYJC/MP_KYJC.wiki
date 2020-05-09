@@ -1,6 +1,6 @@
 # 2020/4/29 Simple UI and Content Realization Meetings
 
-* The tab consists of main, tips, recipe and refrigerators.
+* The tab consists of main, tips, recipe and my refrigerator.
 
 > **MAIN**
 
