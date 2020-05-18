@@ -34,3 +34,8 @@
 -Material Management : View/delete ingredients 
 
 -Recipe Recommendation : Recommend a recipe using the ingredients you have
+
+
+# 2020/5/11 
+* Conduct the meeting by researching UI configuration and DB deployment and showing what you have learned.
+* having a meeting once a week to talk about what we should do and how far it has progressed.
