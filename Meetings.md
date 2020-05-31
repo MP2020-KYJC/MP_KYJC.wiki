@@ -36,8 +36,23 @@
 -Recipe Recommendation : Recommend a recipe using the ingredients you have
 
 
-# 2020/5/4 - 2020/10
+# 2020/5/4 - 2020/5/10
 * Conduct the meeting by researching UI configuration and DB deployment and showing what you have learned.
 * having a meeting once a week to talk about what we should do and how far it has progressed.
-* Jinkyung Kim, Siyeon Cho - DB
-* Chanyoung Yeo, Hyunseo Jung - UI
+*Jinkyung Kim - Configure and investigate DB
+*Chanyoung Yeo - Investigation into the implementation of hashtags, search functions, recommended algorithms, and material matching algorithms
+*Hyunseo Jung - when click action occurs, change the fragment through bottom navigation view
+* Siyeon Cho - Investigation into the implementation of hashtags, search functions, recommended algorithms, and material matching algorithms
+
+# 2020/5/11 - 2020/5/17
+*Jinkyung Kim - Modify the attribute and save the table as an Excel file, populate the data for each attribute
+*Chanyoung Yeo - Investigation into the implementation of hashtags, search functions, recommended algorithms, and material matching algorithms
+*Hyunseo Jung - Configure custom action bar (includes icon, search bar, image button)
+* Siyeon Cho - Implementing Excel jxl library related to DB usage
+
+
+# 2020/5/18 - 2020/5/24
+*Jinkyung Kim - Use jxl library in Android studio to read/write Excel content
+*Chanyoung Yeo - Configuring the Detail Recipe page UI
+*Hyunseo Jung - Configuring the My Page menu through the navigation drawer
+* Siyeon Cho - Intro screen, Member information input screen, Preferred hashtag selection screen UI and functions implemented
