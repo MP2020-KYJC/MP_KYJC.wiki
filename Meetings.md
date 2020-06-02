@@ -51,7 +51,7 @@
 # 2020/5/11 - 2020/5/17
 -Jinkyung Kim - Modify the attribute and save the table as an Excel file, populate the data for each attribute
 
--Chanyoung Yeo - Investigation into the implementation of hashtags, search functions, recommended algorithms, and material matching algorithms
+-Chanyoung Yeo - Fragment1 (Main Page) UI / ConfigurationFragment2 & Fragment3 (Tip Page & Recipe Page) UI Configuration
 
 -Hyunseo Jung - Configure custom action bar (includes icon, search bar, image button)
 
