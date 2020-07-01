@@ -66,3 +66,6 @@
 -Hyunseo Jung - Configuring the My Page menu through the navigation drawer
 
 -Siyeon Cho - Intro screen, Member information input screen, Preferred hashtag selection screen UI and functions implemented
+
+# 2020/5/25 ~
+Implementation
